@@ -2,7 +2,7 @@ package edu.pzks.opensource;
 
 
 /*
-@author   AlexAT
+@author   Dovhal Kyrylo
 @project   open-source
 @class  MyController
 @version  1.0.0
